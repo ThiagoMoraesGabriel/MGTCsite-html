@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    margin: 0px;
+}
+/*MENU*/
+.barra{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+.barra ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.barra  ul li{
+    display: inline;
+}
+.barra  ul li a{
+    color: rgb(255, 248, 248);
+    text-decoration: none;
+}
+.barra{
+    color: beige;
+    text-align: center;
+}
+.barra  ul li a:hover{
+    color: rgb(136, 136, 136);
+}
+
+/*Pesquisa*/
+
+.container{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 10px;
+    margin: 0%;
+}
+.menu{
+    font-size: 30px;
+    justify-content: flex-start;
+}
+
+.pesquisa{
+    display: flex;
+    gap: 16px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    height: 50px;
+    border: 2px solid #cbcdd1;
+    border-radius: 8px;
+    padding: 20px;
+    width: 880px;
+    margin: 10px;
+    text-align: center;
+}
+.fa-magnifying-glass{
+    font-size: 20px;
+    justify-content: space-between;
+}
+.botoes{
+    font-size: 30px;
+    display: flex;
+}
+
+
+.nav2{
+    
+    color: black;
+    text-align: center;
+    padding: 30px;
+}
+.nav2 ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.nav2  ul li{
+    display: inline;
+}
+.nav2  ul li a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 10px;
+    font-size: 15px ; 
+}
+.nav2{
+    color: beige;
+    text-align: center;
+}
+.nav2  ul li a:hover{
+    color: rgb(136, 115, 115);
+}
+
+.camisa{
+    font-size: 30px;
+text-align: center;
+}
+.linha{
+    margin-top: 80px ;
+    text-align: center;
+    color: rgb(82, 80, 80);
+}
+.linha2{
+
+    color: rgb(82, 80, 80);
+    margin-top: 10px;
+    margin-left: 265px;
+    font-size: 10px;
+}
+
+.box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    margin-top: -1rem;
+    margin-right: 16rem;
+    
+}
+.card3{
+    display: flex;
+    gap: 15px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    height: 40px;
+    border: 1px solid #d5dce9;
+    border-radius: 45px;
+    padding: 12px;
+    width: 140px;
+
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+}
+
+#modelo{
+  width: 335px;
+  height: 400px;
+ margin: auto;
+ border-radius: 15px;
+}
+
+.img-camisa{
+    align-items: center;
+    text-align: center;
+    margin-left: 260px;
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+   
+   }
+   
+   p{
+    color: rgb(100, 100, 100);
+   }
+   
+   #logo{
+    height: 90px;
+    width: 135px;
+}
+.botton{
+    width: 340px;
+    height: 30px;
+    border-radius: 15px;
+    }

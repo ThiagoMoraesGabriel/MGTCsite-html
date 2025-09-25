@@ -1,0 +1,368 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    margin: 0px;
+}
+/*MENU*/
+.barra{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+.barra ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.barra  ul li{
+    display: inline;
+}
+.barra  ul li a{
+    color: rgb(255, 248, 248);
+    text-decoration: none;
+}
+.barra{
+    color: beige;
+    text-align: center;
+}
+.barra  ul li a:hover{
+    color: rgb(136, 136, 136);
+}
+
+/*Pesquisa*/
+
+.container{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 10px;
+    margin: 0%;
+}
+.menu{
+    font-size: 30px;
+    justify-content: flex-start;
+}
+#logo{
+    height: 90px;
+    width: 135px;
+}
+
+.intro img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+
+}
+
+.intro:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+.pesquisa{
+    display: flex;
+    gap: 16px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    height: 50px;
+    border: 2px solid #cbcdd1;
+    border-radius: 8px;
+    padding: 20px;
+    width: 880px;
+    margin: 10px;
+    text-align: center;
+}
+.fa-magnifying-glass{
+    font-size: 20px;
+    justify-content: space-between;
+}
+.botoes{
+    font-size: 30px;
+    display: flex;
+}
+
+/*lista*/
+
+
+
+main{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+main{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+.intro{
+    text-align: center;
+    margin-top: 50px;
+    background-color: rgba(115, 122, 131, 0.2);
+    border-radius: 20px;
+    height: 380px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  
+    background-color: rgba(101, 104, 109, 0.4);
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: rem;
+    width: 100;
+    align-items: center;
+}
+.card{
+    display: flex;
+    gap: 15px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    height: 56px;
+    border: 1px solid #d5dce9;
+    border-radius: 8px;
+    padding: 16px;
+    width: 240px;
+    margin: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    font-size: 15;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+}
+
+h2{
+    margin-top: 10px;
+    
+}
+
+/*Femino*/
+.Feminina{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+
+.card1{
+    display: flex;
+    gap: 16px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 190px;
+    border-radius: 45px;
+    padding: 16px;
+    width: 167px;
+    margin: 30px;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+
+   
+}
+.card1:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/*Opções**/
+.nav2{
+    
+    color: black;
+    text-align: center;
+    padding: 30px;
+}
+.nav2 ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.nav2  ul li{
+    display: inline;
+}
+.nav2  ul li a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 10px;
+    font-size: 15px ; 
+}
+.nav2{
+    color: beige;
+    text-align: center;
+}
+.nav2  ul li a:hover{
+    color: rgb(136, 115, 115);
+}
+
+.Masculino{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.card2{
+    display: flex;
+    gap: 16px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 190px;
+    border-radius: 45px;
+    padding: 16px;
+    width: 167px;
+    margin: 30px;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card2:hover{
+    transform: translateY(5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+#imgs {
+    width: 167px;
+    height: 190px;
+    border-radius: 45px;
+    justify-content: space-between;
+    
+}
+
+.MGTCs{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.card3{
+    display: flex;
+    gap: 16px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 330px;
+    border-radius: 25px;
+    padding: 5px;
+    width: 310px;
+    margin: 30px;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card3:hover{
+    transform: translateY(5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+#imgs1 {
+    width: 280px;
+    height: 300px;
+    border-radius: 25px;
+    justify-content: space-between;
+    
+}
+
+.Crianças{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.card4{
+    display: flex;
+    gap: 16px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 190px;
+    border-radius: 45px;
+    padding: 16px;
+    width: 167px;
+    margin: 30px;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card4:hover{
+    transform: translateY(5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+
+    /*Redes Sociais*/
+.rsociais {
+    display: flex;
+justify-content: center;
+align-items: center;
+
+}
+footer{
+    font-family: Arial, Helvetica, sans-serif ;
+    margin: 0px;
+    font-size:20px;
+    text-align: center;
+    background-color: #c7c7c7;
+    color: rgb(255, 255, 255);
+    height: 100px;
+    border-top: 2px solid #555657;
+    padding: 20px 0;
+    }
+
+    
+    /*Contato*/
+.contato{
+font-family: Arial, Helvetica, sans-serif ;
+margin: 0px;
+font-size:17.5px;
+padding: 5px;
+
+}
+.contato-container{
+display: flex;
+justify-content: center;
+flex-direction: column;
+align-items: center;
+background-color: #eeeeee;
+}
+.botton{
+width: 456px;
+height: 30px;
+}
+.email{
+    width: 456px;
+    height: 30px;
+}
+.telefone{
+    width: 456px;
+    min-height: 30px;
+}
+
+#Bannerp{
+    width: 1120px;
+    height: 350px;
+    border-radius: 45px;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+.Promo{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+    
+    gap: 16px;
+    }
